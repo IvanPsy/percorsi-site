@@ -50,6 +50,14 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+# Il file di verifica di Search Console resta online ma fuori dalla sitemap
+# (audit trimestrale del 15/11/2026: era l'unica URL «Rilevata, non indicizzata»).
+defaults:
+  - scope:
+      path: "googled29362825b2f1d97.html"
+    values:
+      sitemap: false
+
 exclude:
   - README.md
   - CLAUDE.md
