@@ -17,7 +17,7 @@ Filo che lega i percorsi: **si lavora con chi sta accanto al problema** (genitor
 - **Parametro `da`**: `?da=scheda-<slug>` (unico valore ammesso nella prima finestra) viene letto dal modulo in un campo nascosto e inviato come `da`. Lo script condiviso con Equilibrio ha dal 12/10 un ramo proprio per gli invii con `source` che comincia per «Percorsi» (versione `2026-10-12-a`, pubblicata il 12/10): oggetto `[Percorsi]` o `[Percorsi CCQ]` e riga `Da:`. Il valore arriva anche nella riga «Pagina:», insieme all'eventuale `gclid`.
 - **Il nome del metodo clinico non va in pagina**: i percorsi sono di Ivan e riprendono gli ingredienti dei metodi con evidenza, senza applicarli come marchio (vale per SPACE e NVR sulla pagina genitori; decisione dell'8/10/2026, che sostituisce il «finché manca la formazione ufficiale» del 7/10). Le fonti scientifiche in fondo alla pagina sono pubbliche e restano.
 - Linguaggio centrato sulla persona, comunicazione orientata al positivo, nessun rimando ad altri colleghi. Niente «esperto», «specialista», «garantisce», «guarigione».
-- **Si lavora in locale e ci si ferma: il push lo fa Ivan a mano.** Si modifica il file originale, niente copie parallele.
+- **Si modifica il file originale, niente copie parallele.** Dal 13/10/2026 il repo si invia da solo ogni ora da Air e Mini (`corpus/_sistema/siti-sync.sh`): ogni modifica salvata va online entro un'ora.
 
 ## Struttura
 
