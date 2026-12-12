@@ -1,13 +1,13 @@
 /* percorsi.ivanferrero.it · foglio unico. Caldo, chiaro, leggibile da telefono.
    Nessun font esterno: niente richieste a terzi. Il banner di consenso compare
-   solo quando ads_tag_id è valorizzato in _config.yml (P08, 12/10/2026). */
+   solo quando ads_tag_id è valorizzato in _config.yml. */
 :root {
   --bg: #FBF8F3;
   --panel: #F2EDE4;
   --line: #E3DCD0;
   --ink: #1F2A2E;
   --muted: #5B6468;
-  --soft: #5F676B;   /* 12/12/2026: 5,45 a 1 sul fondo, 4,95 sul pannello, 5,77 sul bianco (prima #8A9296, 3 a 1) */
+  --soft: #5F676B;   /* contrasto: 5,45 a 1 sul fondo, 4,95 sul pannello, 5,77 sul bianco */
   --accent: #1F6F6B;
   --accent-dark: #174F4C;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
@@ -100,7 +100,7 @@ section.panel { background: var(--panel); }
 .cform-done-icon { font-size: 2rem; color: var(--accent); margin: 0; }
 [hidden] { display: none !important; }
 
-/* banner di consenso (P08): due pulsanti identici, il no pesa quanto il sì */
+/* banner di consenso: due pulsanti identici, il no pesa quanto il sì */
 .consenso { position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 560px; margin: 0 auto; z-index: 50; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 8px; padding: 1.1rem 1.25rem 1.2rem; box-shadow: 0 10px 32px rgba(31,42,46,.16); }
 .consenso-titolo { font-family: var(--serif); font-size: 1.15rem; color: var(--ink); margin: 0 0 .4rem; }
 .consenso-testo { font-size: .93rem; line-height: 1.55; color: var(--muted); margin: 0 0 1rem; }
@@ -136,7 +136,7 @@ section.panel { background: var(--panel); }
   .cform { padding: 1.1rem; }
 }
 
-/* ═══ 12/12/2026 · interventi I1, I4, I5, I6 del pacchetto dell'11/12 ═══ */
+/* ═══ prima schermata, sommario, modulo e piè di pagina della pagina dei genitori ═══ */
 .chi-parla { font-size: .95rem; color: var(--muted); margin: 0 0 1.1rem; }
 .hero-low { font-size: .97rem; color: var(--muted); margin: .9rem 0 0; }
 .hero-low a { padding: 12px 0; }
@@ -203,10 +203,9 @@ section.sommario-wrap { padding: 1.4rem 0; }
   .consenso { left: auto; right: 16px; bottom: 16px; max-width: 320px; margin: 0; }
 }
 
-/* ===== Guida e questionario (porte basse), P15 12/12/2026 ===== */
+/* ===== Guida e questionario (porte basse) ===== */
 /* Stili delle due porte basse del percorso genitori: la guida (/genitori/guida/)
-   e il questionario (/genitori/per-amore/). Collegato dentro le due pagine finché
-   la sessione principale non lo fonde in main.css. Usa le variabili di main.css. */
+   e il questionario (/genitori/per-amore/). Usano le variabili di sopra. */
 
 /* ── colonna stretta e corpo leggibile da telefono ───────────────────── */
 .guida .container, .container.stretto { max-width: 660px; }

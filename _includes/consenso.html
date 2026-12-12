@@ -1,12 +1,10 @@
 {% comment %}
-  Banner di consenso (P08, 12/10/2026). Incluso da _layouts/default.html solo se
-  ads_tag_id in _config.yml non è vuoto. La logica (salvataggio, caricamento del
-  tag, revoca) sta in _includes/head.html, in window.percConsenso: qui c'è solo
-  la faccia. Due pulsanti dello stesso peso, stesso stile, stessa distanza: dire
-  di no costa quanto dire di sì. Si riapre dal link «Preferenze sui cookie» del
-  footer (id percConsensoApri).
-  12/12/2026: testo accorciato e titolo nascosto da telefono (main.css), perché
-  il banner non copra il bottone della prima schermata. Logica invariata.
+  Banner di consenso. Incluso da _layouts/default.html solo se ads_tag_id in
+  _config.yml non è vuoto. La logica (salvataggio, caricamento del tag, revoca)
+  sta in _includes/head.html, in window.percConsenso: qui c'è solo la faccia.
+  Due pulsanti dello stesso peso: dire di no costa quanto dire di sì. Si riapre
+  dal link «Preferenze sui cookie» del footer (id percConsensoApri). Da telefono
+  il titolo è nascosto (main.css) perché il banner non copra il bottone.
 {% endcomment %}
 <div class="consenso" id="percConsenso" role="dialog" aria-labelledby="percConsensoTitolo" aria-describedby="percConsensoTesto" hidden>
   <p class="consenso-titolo" id="percConsensoTitolo">Una sola domanda, poi leggi in pace</p>

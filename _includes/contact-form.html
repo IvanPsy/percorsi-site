@@ -1,24 +1,18 @@
 {% comment %}
-  Modulo di contatto dell'incubatore. Derivato da quello di Equilibrio (21/08/2026)
-  e ridotto all'osso: niente pixel, niente eventi superflui.
-  Conversione (P08, 12/10/2026): UNA sola, «PERC Genitori · Modulo consegnato»,
-  inviata dentro consegnato(), cioè solo dopo {"ok":true}, solo per
-  source="Percorsi - Genitori" e solo se il visitatore ha detto sì al banner
+  Modulo di contatto dell'incubatore: stesso Apps Script di Equilibrio, senza pixel.
+  Parametri: source (nome della pagina, obbligatorio), chips (righe separate da
+  "|" che diventano pulsanti facoltativi: ogni pulsante PREPONE la sua riga nel
+  messaggio, che resta dell'utente e si può cancellare).
+  Il successo si dichiara SOLO dopo che il server ha risposto {"ok":true}; se la
+  consegna fallisce, la pagina lo dice e offre email e WhatsApp con il testo già
+  pronto.
+  Conversione: una sola, «PERC Genitori · Modulo consegnato», inviata dentro
+  consegnato(), solo per source="Percorsi - Genitori" e solo con il sì al banner
   (window.percConv la scarta altrimenti). Nessun dato del modulo va a Google.
-  Parametro "da" (P06, decisione del 9/10): il rimando dalle schede porta
-  ?da=scheda-<slug>, le porte del questionario e della guida ?da=per-amore e
-  ?da=guida (12/12/2026); il campo nascosto lo legge e lo invia come "da". Lo script
-  condiviso con Equilibrio oggi lo ignora (non va modificato), ma il valore
-  arriva comunque nella riga «Pagina:» dell'avviso, che è l'indirizzo completo.
-  Regola ereditata e non negoziabile: il successo si dichiara SOLO dopo che il
-  server ha risposto {"ok":true}. Se la consegna fallisce, la pagina lo dice e
-  offre email e WhatsApp con il testo già pronto.
-  12/12/2026 (I6): nome facoltativo e campo «diverso» composti nel messaggio
-  lato browser (cformComponi), errore accanto all'email, nota sotto il bottone
-  leggibile con il link all'informativa, messaggio dopo l'invio riscritto.
-  Parametri: source (nome della pagina, obbligatorio), chips (lista di righe
-  separate da "|" che diventano pulsanti facoltativi: ogni pulsante PREPONE la sua
-  riga nel messaggio, che resta dell'utente e si può cancellare).
+  Parametro "da" (?da=scheda-<slug>, per-amore, guida): letto in un campo nascosto
+  e inviato come "da"; lo script lo mette nell'oggetto e nella riga «Da:».
+  Nome e campo «diverso» sono facoltativi e composti nel messaggio dal browser
+  (cformComponi); lo script non cambia.
 {% endcomment %}
 {% assign form_source = include.source | default: "Percorsi - pagina generica" %}
 {% if include.chips %}{% assign chips = include.chips | split: "|" %}{% endif %}

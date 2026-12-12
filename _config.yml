@@ -1,7 +1,5 @@
 # percorsi.ivanferrero.it · incubatore dei percorsi clinici in prova
-# Un sottodominio, una cartella per percorso. Un percorso che supera il cancello
-# (5 contatti clinici qualificati, come Equilibrio) si guadagna il suo sito;
-# uno che non lo supera si archivia spostando la cartella in _archivio/.
+# Un sottodominio, una cartella per percorso. Cancello e archiviazione: CLAUDE.md.
 title: "Percorsi · Ivan Ferrero"
 url: "https://percorsi.ivanferrero.it"
 baseurl: ""
@@ -17,13 +15,13 @@ hub_url: "https://www.ivanferrero.it/"
 equilibrio_url: "https://equilibrio.ivanferrero.it/"
 opl_url: "https://www.opl.it/psicologi/16571/Ferrero-Ivan"
 # Domicilio professionale (D.Lgs. 70/2003, art. 7): nel piè di pagina e nella
-# privacy. Deciso da Ivan il 12/12/2026 (dal colophon dei libri; lo riverifica lui).
+# privacy. Da riverificare da parte di Ivan.
 domicilio: "Via Maddalena di Canossa 2, 20013 Magenta (MI)"
 codice_url: "https://www.psy.it/la-professione-psicologica/codice-deontologico-degli-psicologi-italiani/codice-deontologico-vigente/"
 linkedin_url: "https://www.linkedin.com/in/ivan-ferrero-psicologo"
 
 # Listino unico dell'incubatore: su ogni nicchia variano i contenuti, non il
-# formato né il prezzo (decisione del 07/10/2026). Si cambia qui, una volta sola.
+# formato né il prezzo. Fonte unica: si cambia qui, una volta sola.
 prezzo_seduta: "120"
 prezzo_valutazione: "230"
 durata_seduta: "50 minuti"
@@ -31,20 +29,19 @@ nota_costi: "A ogni importo si aggiungono il 2% ENPAP e 2 euro di bollo. Fattura
 
 # Modulo di contatto: lo stesso Apps Script di Equilibrio (manda una email vera a
 # Ivan e risponde {"ok":true}; il campo "source" dice da quale pagina arriva).
-# Script e istruzioni: clinica/framework/dipendenze-sessuali_framework/framework-clinico/
+# Script: corpus/clinica/framework/dipendenze-sessuali_framework/equilibrio_retrobottega/
 # de_cartella_lavoro/sito/equilibrio-contatti.gs. Vuoto = il modulo mostra subito
 # le vie dirette (email e WhatsApp) invece di fingere di aver inviato.
 contact_endpoint: "https://script.google.com/macros/s/AKfycbxTh7Ny9BqsWV4TPbgWJlF25nKJPHC_rzHaqXvOgsbHeQmak_xcbKWY5u78-W_WiZE/exec"
 
-# Google Ads, percorso genitori (P07, 12/10/2026; cablato da P08 lo stesso giorno).
-# Le tre chiavi accendono INSIEME: tag in _includes/head.html, banner di consenso
-# (_includes/consenso.html), paragrafo dedicato in /privacy/ e nota nel footer.
-# Vuote = nessun tag, nessun banner, sito senza cookie come prima.
-# Il tag parte SOLO dopo il consenso (Consent Mode di base): chi rifiuta non
-# carica niente da Google. Nessun GA4 (STRATEGIA-GENITORI §4.3), nessuna
-# conversione avanzata (allow_enhanced_conversions: false nel tag).
+# Google Ads, percorso genitori. Le tre chiavi ads_* accendono INSIEME: tag in
+# _includes/head.html, banner di consenso (_includes/consenso.html), paragrafo
+# dedicato in /privacy/ e nota nel footer. Vuote = nessun tag, nessun banner,
+# sito senza cookie. Il tag parte SOLO dopo il sì al banner (Consent Mode di
+# base), senza conversioni avanzate. Niente GA4.
 # Contatore delle aperture di Cloudflare (senza cookie, senza riconoscere le persone).
-# Vuoto = nessun contatore. Si accende solo su /genitori/ e /genitori/guida/ (elenco in _layouts/default.html; MAI sul questionario, che promette «nessun dato lascia questa pagina»).
+# Vuoto = nessun contatore. Si accende solo su /genitori/ e /genitori/guida/
+# (elenco in _layouts/default.html), mai sul questionario.
 cf_beacon_token: "fff3c06efdc54ae69a3c1e39e749764c"
 
 ads_tag_id: "AW-1004214539"               # lo stesso tag di Equilibrio (stesso account)
