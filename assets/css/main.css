@@ -202,3 +202,131 @@ section.sommario-wrap { padding: 1.4rem 0; }
 @media (min-width: 1100px) {
   .consenso { left: auto; right: 16px; bottom: 16px; max-width: 320px; margin: 0; }
 }
+
+/* ===== Guida e questionario (porte basse), P15 12/12/2026 ===== */
+/* Stili delle due porte basse del percorso genitori: la guida (/genitori/guida/)
+   e il questionario (/genitori/per-amore/). Collegato dentro le due pagine finché
+   la sessione principale non lo fonde in main.css. Usa le variabili di main.css. */
+
+/* ── colonna stretta e corpo leggibile da telefono ───────────────────── */
+.guida .container, .container.stretto { max-width: 660px; }
+.guida { font-size: 1.125rem; line-height: 1.75; }           /* 18 px */
+.guida p, .guida li { max-width: 38em; }
+.guida h2 { margin-top: .2rem; }
+.guida h3 { font-family: var(--sans); font-size: 1.05rem; font-weight: 700; margin: 1.8rem 0 .4rem; }
+.guida-sezione { padding: 2.6rem 0; }
+.guida-testa h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); }
+.guida-avviso { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: .7rem 1rem; margin-top: 1.2rem; }
+.guida-pdf a { font-weight: 600; padding: .6rem 0; }
+.guida-pdf { line-height: 2.2; }
+.nota-sezione { font-size: 1rem; color: var(--muted); border-left: 3px solid #B8860B; padding-left: .8rem; }
+.guida blockquote { margin: 1.2rem 0; padding: .9rem 1.1rem; background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 4px; font-family: var(--serif); font-size: 1.12rem; }
+
+/* riquadro «Prima di andare avanti» / «Prima di tutto» */
+.riquadro-prima { background: #FFF8EC; border: 1px solid #E8D3A8; border-left: 4px solid #B8860B; border-radius: 6px; padding: 1.2rem 1.3rem; margin: 0 0 1.6rem; }
+.riquadro-prima h2, .riquadro-prima h3 { margin-top: 0; }
+.riquadro-prima p:last-child { margin-bottom: 0; }
+.prima-lista { padding-left: 1.1rem; margin: .8rem 0 0; }
+.prima-lista li { margin-bottom: .9rem; }
+
+/* sommario */
+.sommario { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1.1rem 1.3rem; margin-top: 1.6rem; }
+.sommario h2 { font-size: 1.25rem; }
+.sommario ol { margin: .4rem 0 0; padding-left: 1.4rem; }
+.sommario li { margin-bottom: .1rem; }
+.sommario a { display: block; padding: .35rem 0; line-height: 1.4; }
+
+/* elenco da spuntare e righe da compilare */
+.spunte { list-style: none; padding: 0; margin: 1.2rem 0 1.6rem; }
+.spunte li { position: relative; padding: .55rem 0 .55rem 2rem; border-bottom: 1px solid var(--line); margin: 0; }
+.spunte li::before { content: "☐"; position: absolute; left: 0; top: .5rem; font-size: 1.2rem; color: var(--accent); }
+.riga-giorni { display: inline-block; white-space: nowrap; color: var(--muted); font-size: .95rem; margin-left: .3rem; }
+.righe { height: 56px; margin: .2rem 0 1.2rem; background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 27px, #D8D0C2 27px, #D8D0C2 28px); }
+.caselle { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 1.2rem 0 1.4rem; }
+.casella { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: .8rem 1rem; }
+.casella-titolo { font-weight: 600; font-size: 1rem; margin-bottom: .3rem; }
+.casella .righe { margin: 0; height: 84px; }
+.campi { list-style: none; padding: 0; margin: 1rem 0 1.4rem; }
+.campi li { margin-bottom: 1rem; line-height: 2.2; }
+.riga-lunga, .riga-media, .riga-corta { display: inline-block; border-bottom: 1px solid var(--soft); vertical-align: bottom; height: 1.4em; }
+.riga-lunga { width: 100%; max-width: 22em; }
+.riga-media { width: 10em; max-width: 100%; }
+.riga-corta { width: 5em; }
+
+/* chiusura */
+.porte-guida { padding-left: 1.1rem; }
+.porte-guida li { margin-bottom: 1rem; }
+.numeri { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: .9rem 1.1rem; margin: 1.6rem 0; font-size: 1rem; }
+.numeri p { margin: 0; }
+.firma { font-size: 1rem; color: var(--muted); }
+/* il grigio delle fonti di main.css è troppo chiaro: qui almeno 4,5 a 1 */
+.guida .sources, .guida .sources a { color: var(--muted); }
+.guida .sources { font-size: .9rem; }
+.guida .sources a { overflow-wrap: anywhere; }
+
+.solo-stampa { display: none; }
+
+/* ── questionario ───────────────────────────────────────────────────── */
+.nota-ragazzo { font-size: .98rem; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: .8rem 1rem; margin-top: 1.2rem; }
+.avviso-nojs { background: #FFF8EC; border: 1px solid #E8D3A8; border-left: 4px solid #B8860B; border-radius: 6px; padding: 1rem 1.2rem; margin-bottom: 1.6rem; }
+.avviso-nojs p { margin: 0; }
+.q-form h2 { font-size: 1.35rem; margin-top: 2rem; }
+.q-form h2:first-child { margin-top: 0; }
+fieldset.q { border: 1px solid var(--line); border-radius: 6px; background: #fff; padding: .9rem 1rem .5rem; margin: 0 0 1rem; min-width: 0; }
+fieldset.q legend { font-weight: 600; padding: 0; line-height: 1.45; float: left; width: 100%; }
+fieldset.q legend + * { clear: both; }
+.q-scelte { display: flex; flex-wrap: wrap; gap: .2rem .4rem; margin-top: .3rem; }
+.q-scelte label { display: flex; align-items: center; gap: .55rem; min-height: 44px; padding: .4rem .7rem .4rem .4rem; border-radius: 6px; cursor: pointer; flex: 1 1 100%; line-height: 1.35; }
+.q-scelte label:hover { background: var(--panel); }
+.q-scelte input { width: 1.25rem; height: 1.25rem; margin: 0; flex: 0 0 auto; accent-color: var(--accent); }
+.q-scelte input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#qForm fieldset[id^="f-v"] .q-scelte label { flex: 1 1 40%; }
+@media (min-width: 560px) {
+  #qForm fieldset[id^="f-v"] .q-scelte label { flex: 1 1 auto; }
+}
+fieldset.q.q-manca { border-color: #9B3B2E; box-shadow: inset 3px 0 0 #9B3B2E; }
+.q-manca-msg { color: #9B3B2E; font-size: .95rem; margin: .2rem 0 0; }
+.q-errore { color: #9B3B2E; font-weight: 600; min-height: 1px; margin: .8rem 0; }
+.q-errore:empty { margin: 0; }
+.q-invia { min-height: 48px; margin-top: .4rem; }
+.cform-note { color: var(--muted); }
+
+.esito { margin-top: 2.4rem; padding-top: 2rem; border-top: 2px solid var(--accent); }
+.esito:focus, .esito h2:focus { outline: none; }
+.esito h3 { font-family: var(--sans); font-size: 1.05rem; font-weight: 700; margin-top: 1.6rem; }
+.esito-voci { list-style: none; padding: 0; margin: 1rem 0; }
+.esito-voci li { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: .9rem 1.1rem .3rem; margin-bottom: .9rem; }
+.esito-voci h3 { margin-top: 0; font-family: var(--serif); font-weight: 500; font-size: 1.15rem; }
+.esito-lavoro { color: var(--accent-dark); font-weight: 600; }
+.porte { padding-left: 1.1rem; }
+.porte li { margin-bottom: .9rem; }
+.porte a { padding: .3rem 0; font-weight: 600; }
+
+@media (max-width: 480px) {
+  .guida { font-size: 1.0625rem; }                              /* 17 px */
+  .caselle { grid-template-columns: 1fr; }
+  .guida-sezione { padding: 2.1rem 0; }
+}
+
+/* ── stampa e PDF ───────────────────────────────────────────────────── */
+@media print {
+  @page { size: A4; margin: 22mm 20mm 22mm 20mm; }
+  body { background: #fff; font-size: 11pt; }
+  .site-nav, .site-footer, .consenso, .solo-schermo { display: none !important; }
+  .solo-stampa { display: block; }
+  section, .guida-sezione { padding: 0; border: 0 !important; background: #fff !important; }
+  section + section { border-top: 0; }
+  .guida { font-size: 11pt; line-height: 1.55; }
+  .guida .container { max-width: none; padding: 0; }
+  .guida p, .guida li { max-width: none; }
+  .guida-sezione { margin-top: 1.1em; }
+  .guida h2 { font-size: 16pt; margin-top: .6em; break-after: avoid; page-break-after: avoid; }
+  .guida h3 { break-after: avoid; page-break-after: avoid; }
+  .guida-testa { padding: 0 0 .6em; }
+  .guida-testa h1 { font-size: 22pt; }
+  .casella, blockquote, .spunte li, .numeri, .prima-lista li { break-inside: avoid; page-break-inside: avoid; }
+  .riquadro-prima { background: #FFF8EC !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #a-cuore { break-before: page; page-break-before: always; }
+  a { color: inherit; text-decoration: none; }
+  .righe { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
