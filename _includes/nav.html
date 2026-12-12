@@ -1,9 +1,14 @@
+{% comment %}
+  «Chi sono» resta nel sito: porta alla sezione della pagina dei genitori (12/12/2026).
+  «Scrivimi» va al modulo della pagina stessa se la pagina ha `modulo: true` nel
+  front matter, altrimenti al modulo della pagina dei genitori: così funziona su ogni pagina.
+{% endcomment %}
 <nav class="site-nav" aria-label="Navigazione principale">
   <div class="container">
     <a href="{{ '/' | relative_url }}" class="site-nav-brand">{{ site.author }} <span>· Percorsi</span></a>
     <div class="site-nav-links">
-      <a href="{{ site.hub_url }}">Chi sono</a>
-      <a href="#contatto">Scrivimi</a>
+      <a href="{{ '/genitori/#chi-sono' | relative_url }}">Chi sono</a>
+      <a href="{% if page.modulo %}#contatto{% else %}{{ '/genitori/#contatto' | relative_url }}{% endif %}">Scrivimi</a>
     </div>
   </div>
 </nav>

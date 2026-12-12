@@ -5,10 +5,12 @@
   la faccia. Due pulsanti dello stesso peso, stesso stile, stessa distanza: dire
   di no costa quanto dire di sì. Si riapre dal link «Preferenze sui cookie» del
   footer (id percConsensoApri).
+  12/12/2026: testo accorciato e titolo nascosto da telefono (main.css), perché
+  il banner non copra il bottone della prima schermata. Logica invariata.
 {% endcomment %}
 <div class="consenso" id="percConsenso" role="dialog" aria-labelledby="percConsensoTitolo" aria-describedby="percConsensoTesto" hidden>
   <p class="consenso-titolo" id="percConsensoTitolo">Una sola domanda, poi leggi in pace</p>
-  <p class="consenso-testo" id="percConsensoTesto">Posso usare un cookie di Google Ads per sapere se gli annunci aiutano qualcuno a trovarmi e a scrivermi? Serve a me per contare, non a Google per profilarti: niente pubblicità che ti segue, e quello che mi scrivi non gli arriva mai. Se dici no, il sito funziona uguale. <a href="{{ '/privacy/' | relative_url }}#annunci">Cosa succede, nel dettaglio</a>.</p>
+  <p class="consenso-testo" id="percConsensoTesto">Posso usare un cookie di Google Ads solo per contare se gli annunci portano qualcuno a scrivermi? Niente pubblicità che ti segue; quello che scrivi non arriva a Google. Se dici no, il sito funziona uguale. <a href="{{ '/privacy/' | relative_url }}#annunci">Dettagli</a></p>
   <div class="consenso-azioni">
     <button type="button" class="consenso-btn" id="percConsensoSi">Sì, va bene</button>
     <button type="button" class="consenso-btn" id="percConsensoNo">No, grazie</button>

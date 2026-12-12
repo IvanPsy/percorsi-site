@@ -1,7 +1,8 @@
 <footer class="site-footer">
   <div class="container">
-    <p><strong>{{ site.author }}</strong>, {{ site.credentials }}. P.IVA {{ site.piva }}, {{ site.albo }}.</p>
-    <p>Ricevo solo online, su appuntamento. Il sito principale è <a href="{{ site.hub_url }}">ivanferrero.it</a>; il percorso per la salute sessuale maschile è su <a href="{{ site.equilibrio_url }}">Equilibrio</a>.</p>
-    <p class="site-footer-small"><a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.ads_tag_id and site.ads_tag_id != "" %} · <a href="#" id="percConsensoApri">Preferenze sui cookie</a> · Nessun cookie senza il tuo sì.{% else %} · Questo sito non usa cookie né strumenti di tracciamento.{% endif %}</p>
+    <p><strong>{{ site.author }}</strong>, psicologo e psicoterapeuta, iscritto all'Albo degli Psicologi della Lombardia, sezione A, dal 2006: <a href="{{ site.opl_url }}" target="_blank" rel="noopener">n. 16571, verificabile sull'Albo dell'Ordine</a>. P.IVA {{ site.piva }}. Domicilio professionale: {{ site.domicilio }}. <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p>Ricevo solo online, su appuntamento. L'iscrizione all'Albo abilita alla professione anche quando si svolge online, con le stesse regole: seguo il <a href="{{ site.codice_url }}" target="_blank" rel="noopener">Codice Deontologico degli Psicologi Italiani</a>.</p>
+    <p class="site-footer-urgenze">Questo sito non è un servizio d'emergenza: se c'è un pericolo immediato chiama il 112.</p>
+    <p class="site-footer-small"><a href="{{ '/genitori/#costi' | relative_url }}">Costi</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a>{% if site.ads_tag_id and site.ads_tag_id != "" %} · <a href="#" id="percConsensoApri">Preferenze sui cookie</a> · Nessun cookie senza il tuo sì{% else %} · Nessun cookie né strumento di tracciamento{% endif %} · <a href="{{ site.hub_url }}">ivanferrero.it</a> · <a href="{{ site.equilibrio_url }}">Equilibrio</a></p>
   </div>
 </footer>

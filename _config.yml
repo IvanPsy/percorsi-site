@@ -1,4 +1,4 @@
-# percorsi.ivanferrero.it — incubatore dei percorsi clinici in prova
+# percorsi.ivanferrero.it · incubatore dei percorsi clinici in prova
 # Un sottodominio, una cartella per percorso. Un percorso che supera il cancello
 # (5 contatti clinici qualificati, come Equilibrio) si guadagna il suo sito;
 # uno che non lo supera si archivia spostando la cartella in _archivio/.
@@ -16,6 +16,10 @@ whatsapp_number: "393334339624"
 hub_url: "https://www.ivanferrero.it/"
 equilibrio_url: "https://equilibrio.ivanferrero.it/"
 opl_url: "https://www.opl.it/psicologi/16571/Ferrero-Ivan"
+# Domicilio professionale (D.Lgs. 70/2003, art. 7): nel piè di pagina e nella
+# privacy. Deciso da Ivan il 12/12/2026 (dal colophon dei libri; lo riverifica lui).
+domicilio: "Via Maddalena di Canossa 2, 20013 Magenta (MI)"
+codice_url: "https://www.psy.it/la-professione-psicologica/codice-deontologico-degli-psicologi-italiani/codice-deontologico-vigente/"
 linkedin_url: "https://www.linkedin.com/in/ivan-ferrero-psicologo"
 
 # Listino unico dell'incubatore: su ogni nicchia variano i contenuti, non il
