@@ -44,8 +44,7 @@ contact_endpoint: "https://script.google.com/macros/s/AKfycbxTh7Ny9BqsWV4TPbgWJl
 # carica niente da Google. Nessun GA4 (STRATEGIA-GENITORI §4.3), nessuna
 # conversione avanzata (allow_enhanced_conversions: false nel tag).
 # Contatore delle aperture di Cloudflare (senza cookie, senza riconoscere le persone).
-# Vuoto = nessun contatore. Si accende solo sulle pagine con `conta: true` (pagina dei
-# genitori e guida; MAI sul questionario, che promette «nessun dato lascia questa pagina»).
+# Vuoto = nessun contatore. Si accende solo su /genitori/ e /genitori/guida/ (elenco in _layouts/default.html; MAI sul questionario, che promette «nessun dato lascia questa pagina»).
 cf_beacon_token: "fff3c06efdc54ae69a3c1e39e749764c"
 
 ads_tag_id: "AW-1004214539"               # lo stesso tag di Equilibrio (stesso account)

@@ -11,6 +11,6 @@
 </main>
 {% include footer.html %}
 {% if site.ads_tag_id and site.ads_tag_id != "" %}{% include consenso.html %}{% endif %}
-{% if page.conta and site.cf_beacon_token and site.cf_beacon_token != "" %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cf_beacon_token }}"}'></script>{% endif %}
+{% if site.cf_beacon_token and site.cf_beacon_token != "" %}{% if page.url == "/genitori/" or page.url == "/genitori/guida/" %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cf_beacon_token }}"}'></script>{% endif %}{% endif %}
 </body>
 </html>
