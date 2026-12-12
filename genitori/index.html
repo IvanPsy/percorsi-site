@@ -1,130 +1,233 @@
 ---
 layout: default
-title: "Tuo figlio non vuole aiuto. Tu puoi cominciare comunque."
-seo_title: "Mio figlio ha l'ansia e rifiuta lo psicologo: percorso per genitori online"
-description: "Percorso psicologico online per genitori di ragazzi dai 6 ai 17 anni che vivono con l'ansia, si ritirano o rifiutano ogni aiuto. Si lavora con voi, senza che vostro figlio debba venire in seduta. Dieci incontri a obiettivo, con misure."
-og_description: "Ivan Ferrero, psicologo e psicoterapeuta iscritto all'Albo degli Psicologi della Lombardia. Percorsi online per genitori, riservati, su appuntamento."
-# Prima pagina dell'incubatore (07/10/2026). Nicchia: genitori di ragazzi con ansia
-# o che rifiutano l'aiuto, lavoro con i soli genitori (riferimenti clinici: SPACE di
-# Lebowitz e Resistenza Non Violenta di Omer, schede nel breviario del clinico).
-# Il nome dei metodi NON compare nel testo per scelta: il percorso è di Ivan e ne
-# riprende gli ingredienti (decisione dell'8/10/2026). Le fonti in fondo sono pubbliche.
+modulo: true
+title: "Se tuo figlio ha detto no all'aiuto, puoi cominciare tu"
+seo_title: "Mio figlio non vuole andare dallo psicologo: percorso online per genitori"
+description: "Percorso psicologico online per genitori di ragazzi dai 6 ai 17 anni che hanno detto no a ogni aiuto o non vogliono più andare a scuola. Si comincia da te: lui non deve venire. Dieci incontri, un piano scritto, misure a metà e alla fine."
+og_description: "Ivan Ferrero, psicologo e psicoterapeuta iscritto all'Albo degli Psicologi della Lombardia. Percorso online per genitori, su appuntamento."
+# Prima pagina dell'incubatore (07/10/2026), rifatta il 12/12/2026 (interventi I1 e I4
+# del pacchetto dell'11/12, con le decisioni di Ivan del 12/12). Il nome dei metodi
+# clinici NON compare nel testo per scelta: il percorso è di Ivan e ne riprende gli
+# ingredienti (decisione dell'8/10/2026). Il figlio non entra mai in questo percorso
+# e nessun testo lo promette. La chiamata «nessun costo» si scrive solo nella tabella
+# dei costi. Le fonti in fondo sono pubbliche; anni come nelle schede del metodo.
 ---
 <section class="hero">
   <div class="container">
-    <p class="eyebrow">{{ site.author }}, psicoterapeuta · per genitori</p>
-    <h1>Tuo figlio non vuole aiuto. Tu puoi cominciare comunque.</h1>
-    <p class="lead">Lo avete già proposto, forse più di una volta: uno psicologo, un colloquio, anche solo parlarne. La risposta è stata no, o un silenzio che vale un no. Intanto la casa si è riorganizzata intorno a lui: cosa si può dire, dove si può andare, chi risponde al posto suo. Questa pagina è per genitori arrivati a quel punto. Il percorso è per voi, e lui non deve venire in seduta.</p>
+    <p class="eyebrow">Percorso online per genitori</p>
+    <h1>Se tuo figlio ha detto no all'aiuto, puoi cominciare tu.</h1>
+    <p class="lead">Non vuole sentir parlare di psicologi, o non vuole più andare a scuola. Si comincia da te, anche da uno solo di voi: lui non deve venire. E non è un'anticamera in attesa che venga lui: il lavoro è questo. Per genitori di ragazzi dai 6 ai 17 anni.</p>
+    <p class="chi-parla">{{ site.author }}, psicologo e psicoterapeuta, iscritto all'Albo degli Psicologi della Lombardia dal 2006, <a href="{{ site.opl_url }}" target="_blank" rel="noopener">n. 16571</a>. Solo online.</p>
     <div class="hero-ctas">
-      <a href="#contatto" class="btn btn-primary">Scrivimi, partiamo da una chiamata di 15 minuti →</a>
-      <p class="hero-note">La chiamata non si paga e non impegna a niente. Mi scrivi in due righe quanti anni ha e cosa succede in casa, ti rispondo io con due possibilità di orario.</p>
+      <a href="#contatto" class="btn btn-primary">Scrivimi due righe</a>
+      <p class="hero-low">Se prima vuoi capire se fa per voi: <a href="{{ '/genitori/per-amore/' | relative_url }}">alcune domande, senza lasciare nessun dato</a>.</p>
     </div>
   </div>
 </section>
 
-<section>
+<section class="sommario-wrap">
   <div class="container">
-    <h2>Se vi riconoscete in una di queste scene</h2>
-    <p>Le famiglie che arrivano qui raccontano quasi sempre una di due storie, e a volte tutte e due insieme.</p>
+    <details class="sommario">
+      <summary>In questa pagina</summary>
+      <ol>
+        <li><a href="#scene">Le scene in cui riconoscersi</a></li>
+        <li><a href="#per-amore-elenco">Le cose che forse fate già per amore</a></li>
+        <li><a href="#da-te">Perché si comincia da te</a></li>
+        <li><a href="#studi">Che cosa dicono gli studi</a></li>
+        <li><a href="#primo-passo">Il primo passo</a></li>
+        <li><a href="#come-lavoriamo">Come lavoriamo</a></li>
+        <li><a href="#costi">Quanto costa</a></li>
+        <li><a href="#riservatezza">Chi vede che cosa</a></li>
+        <li><a href="#dirlo">Dirlo a tuo figlio</a></li>
+        <li><a href="#non-adatto">Quando non è la strada</a></li>
+        <li><a href="#domande">Alcune domande, con le risposte</a></li>
+        <li><a href="#chi-sono">Chi sono</a></li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section id="scene">
+  <div class="container">
+    <h2>Ti riconosci in una di queste scene?</h2>
     <ul class="check">
-      <li><strong>L'ansia che restringe la casa.</strong> Non va a scuola, o ci va a costo di mattine di guerra. Non esce, non risponde ai messaggi degli amici, chiede di essere rassicurato dieci volte sulla stessa cosa. Voi avete imparato a prevenire: parlate al posto suo, evitate gli ospiti, portate il piatto in camera, giustificate con i professori. Ogni volta funziona per un'ora, e ogni volta la zona in cui lui sta bene si restringe un po'.</li>
-      <li><strong>Il muro.</strong> «Non ho bisogno di uno psicologo.» Porte chiuse, scontri che partono dal nulla, regole che valgono finché non alza la voce. Vi dividete fra chi cede e chi si arrabbia, e in entrambi i casi la sera vi sentite sconfitti. Avete smesso di chiedere alcune cose perché il prezzo di chiederle è diventato troppo alto.</li>
+      <li><strong>Il no all'aiuto.</strong> Gliel'hai proposto più di una volta: uno psicologo, un colloquio. La risposta è stata no, o un silenzio che vale un no.</li>
+      <li><strong>La scuola.</strong> Non vuole più andarci, o ci va dopo mattine che sembrano una trattativa.</li>
+      <li><strong>La paura che restringe la casa.</strong> Non esce, chiede di essere rassicurato dieci volte sulla stessa cosa, e la zona in cui sta bene si restringe.</li>
+      <li><strong>Il muro.</strong> Porte chiuse, scontri dal nulla, regole che valgono finché non alza la voce. Uno di voi cede, l'altro si arrabbia.</li>
+    </ul>
+    <p>Quello che hai già provato non è un fallimento: dice che cosa lui regge, ed è da lì che si parte.</p>
+  </div>
+</section>
+
+<section class="panel" id="per-amore-elenco">
+  <div class="container">
+    <h2>Le cose che forse fate già per amore</h2>
+    <ul class="elenco">
+      <li>Parli tu al posto suo, con i professori o con i parenti.</li>
+      <li>Gli porti da mangiare in camera.</li>
+      <li>Avete smesso di invitare persone o di uscire tutti insieme.</li>
+      <li>Lo tieni a casa quando la mattina diventa impossibile.</li>
+      <li>Rispondi più volte alla stessa domanda, perché si calmi.</li>
+      <li>Eviti certi argomenti perché finiscono con una porta chiusa.</li>
+      <li>Cedi su una regola quando alza la voce.</li>
     </ul>
     <div class="box">
-      <p>Quello che avete fatto fin qui non è un errore. Si chiama <strong>accomodamento</strong>: tutto ciò che un genitore fa per risparmiare al figlio il disagio di adesso. È una risposta d'amore, ed è anche il punto esatto su cui si può lavorare, perché dipende da voi. È l'unica parte della situazione che non richiede il suo permesso.</p>
+      <p><strong>Se ne hai riconosciute alcune, non hai sbagliato.</strong> Sono gesti d'amore, e hanno un nome, <em>accomodamento</em>. Sono anche l'unica parte della situazione che può cambiare senza il suo permesso: un gesto alla volta, e dicendoglielo prima.</p>
+      <p>Una lettura solo tua: <a href="{{ '/genitori/per-amore/' | relative_url }}">alcune domande, senza lasciare nessun dato</a>. Con calma: <a href="{{ '/genitori/guida/' | relative_url }}">la guida da leggere o scaricare</a>.</p>
+    </div>
+    <div class="cta-ripeti">
+      <a href="#contatto" class="btn btn-primary">Scrivimi due righe</a>
     </div>
   </div>
 </section>
 
-<section class="panel">
+<section id="da-te">
   <div class="container">
-    <h2>Perché si lavora con voi, e perché funziona</h2>
-    <p>L'idea di base è semplice e all'inizio suona come una resa: <strong>non potete cambiare vostro figlio, potete cambiare la vostra parte</strong>. Ma una famiglia è un sistema, e quando uno dei pezzi si muove in modo diverso e costante, gli altri si riorganizzano. L'ansia di un ragazzo si regge in piedi anche grazie a ciò che gli altri fanno per lui, e lo stesso vale per lo scontro: non c'è escalation senza due parti.</p>
-    <p>Da qui nascono due approcci, sviluppati fra l'università di Tel Aviv e quella di Yale, che lavorano esclusivamente con i genitori. Il primo insegna a ridurre l'accomodamento un pezzo alla volta, sostituendolo con un messaggio che unisce due cose che di solito sembrano in contraddizione: «capisco che per te è davvero difficile» e «so che puoi farcela». Il secondo insegna a opporsi al comportamento senza cedere e senza contrattaccare, restando presenti: la fermezza come forma di vicinanza, non di controllo.</p>
-    <p>Tutto questo si traduce in cose concrete che fate a casa, da lunedì, con un piano scritto e un solo bersaglio alla volta. Gran parte del lavoro con me serve a reggere la fase in cui lui reagisce, che è quella in cui la tentazione di tornare indietro è più forte per tutti.</p>
-
-    <h3 style="margin-top:2rem">Cosa dicono i dati, e cosa non dicono</h3>
-    <p>Lo studio più solido è uno studio controllato randomizzato pubblicato nel 2020 sulla rivista dell'Accademia americana di psichiatria dell'infanzia e dell'adolescenza: 124 bambini e ragazzi con disturbi d'ansia, assegnati a caso a un trattamento rivolto ai soli genitori oppure alla terapia cognitivo-comportamentale fatta direttamente con il figlio. <strong>Il lavoro con i soli genitori ha prodotto risultati equivalenti</strong>, misurati sull'ansia dei ragazzi, che non avevano mai visto il terapeuta. Per i comportamenti di scontro e di rifiuto, uno studio controllato del 2021 su 101 famiglie di bambini dai 5 ai 13 anni con ADHD, confrontate con famiglie in lista d'attesa, ha misurato una riduzione dei comportamenti problematici e dell'impotenza genitoriale, con un abbandono del percorso del 5% e quasi tutti i padri presenti fino alla fine.</p>
-    <p>Due cose vanno dette con la stessa chiarezza. Le evidenze sono più solide per l'ansia che per il ritiro vero e proprio, e nell'unico studio randomizzato su figli con comportamenti di prepotenza molto gravi verso i genitori l'approccio sulla fermezza non ha ancora dimostrato di fare meglio delle cure abituali a fine percorso. Questi numeri riguardano popolazioni, non vostro figlio, e nessuno può promettervi un esito. Quello che posso dirvi è come si lavora, quanto dura, quanto costa e in quali casi ha senso provarci.</p>
-    <p class="sources">Se volete controllare: Lebowitz E.R. et al., <em>Parent-Based Treatment as Efficacious as Cognitive-Behavioral Therapy for Childhood Anxiety: A Randomized Noninferiority Study</em>, <a href="https://doi.org/10.1016/j.jaac.2019.02.014" target="_blank" rel="noopener">Journal of the American Academy of Child &amp; Adolescent Psychiatry, 2020</a> · Lebowitz E.R. et al., <em>Family accommodation in pediatric anxiety disorders</em>, <a href="https://doi.org/10.1002/da.21998" target="_blank" rel="noopener">Depression and Anxiety, 2013</a> · Omer H., Lebowitz E.R., <em>Nonviolent Resistance: Helping Caregivers Reduce Problematic Behaviors in Children and Adolescents</em>, <a href="https://doi.org/10.1111/jmft.12168" target="_blank" rel="noopener">Journal of Marital and Family Therapy, 2016</a> · Schorr-Sapir I. et al., <em>Parent training in non-violent resistance for children with ADHD: a controlled outcome study</em>, <a href="https://doi.org/10.1007/s00787-021-01723-8" target="_blank" rel="noopener">European Child &amp; Adolescent Psychiatry, 2021</a> · Fongaro E. et al., <a href="https://doi.org/10.3389/fpsyt.2023.1124028" target="_blank" rel="noopener">Frontiers in Psychiatry, 2023</a>.</p>
+    <h2>Perché si comincia da te, e perché non è un'anticamera</h2>
+    <p><strong>Non puoi cambiare tuo figlio, puoi cambiare la tua parte.</strong> In una famiglia i pezzi si tengono: quando uno si muove in modo diverso e costante, gli altri si riorganizzano.</p>
+    <p>Il percorso è tuo, o vostro, non una sala d'attesa in cui vi preparo a portarlo da qualcuno. Il paziente sei tu: lui non deve venire né essere d'accordo, e qui io non lo vedo mai.</p>
+    <p>Si lavora su due cose che gli studi hanno messo alla prova: sostituire, un gesto alla volta, quello che fate per risparmiargli la paura con una frase che tiene insieme «capisco che è difficile» e «so che puoi farcela»; e opporsi a un comportamento senza cedere e senza contrattaccare, con qualche persona di fiducia accanto.</p>
   </div>
 </section>
 
-<section>
+<section class="panel" id="studi">
   <div class="container">
-    <h2>Per chi è, e che cosa viene prima</h2>
-    <p>Il percorso è pensato per genitori di <strong>bambini e ragazzi dai 6 ai 17 anni</strong> nei quali il motore è l'ansia (separazione, scuola, situazioni sociali, paure specifiche, pensieri e rituali che non si fermano) oppure il rifiuto e lo scontro, e che non accettano un aiuto diretto. Se siete due, lavoriamo in due: un accomodamento tolto da uno e mantenuto dall'altro si annulla, e gran parte del lavoro sta proprio nel mettersi d'accordo. Se siete separati, va bene anche così, collegandovi ciascuno da casa sua. E se a venire è uno solo di voi, il percorso si fa in uno.</p>
-    <p>Ci sono situazioni in cui qualcosa viene prima, e preferisco dirvelo qui che farvelo scoprire alla terza seduta:</p>
+    <h2>Che cosa dicono gli studi, e fin dove arrivano</h2>
+    <div class="box">
+      <p><strong>In breve:</strong> le prove più solide riguardano bambini e ragazzi dai 7 ai 14 anni con paure e ansia. Per i ragazzi più grandi, per chi si è ritirato in casa e per chi rifiuta ogni aiuto è un'inferenza ragionata, non un risultato dimostrato. E sono numeri di gruppi, non di tuo figlio: nessuno può prometterti un esito.</p>
+    </div>
+    <p style="margin-top:1.2rem">In uno studio del 2020 su 124 bambini e ragazzi dai 7 ai 14 anni con ansia, il lavoro con i soli genitori <strong>non è risultato inferiore</strong> alla terapia fatta direttamente con il figlio. Per entrare, però, il bambino doveva essere d'accordo. Uno studio del 2024 lo ha portato online fino ai 17 anni, ma sui 15-17 anni i dati sono pochi. Per lo scontro, uno studio del 2022 su 101 famiglie di bambini con ADHD dai 5 ai 13 anni ha visto meno problemi e meno impotenza nei genitori rispetto alla lista d'attesa; nell'unico studio randomizzato su prepotenze molto gravi verso i genitori, il lavoro di gruppo non ha fatto meglio delle cure abituali a quattro mesi.</p>
+    <details class="fonti"><summary>Le fonti, se vuoi controllare</summary>
+    <p class="sources"> Lebowitz E.R. et al., <em>Parent-Based Treatment as Efficacious as Cognitive-Behavioral Therapy for Childhood Anxiety: A Randomized Noninferiority Study</em>, <a href="https://doi.org/10.1016/j.jaac.2019.02.014" target="_blank" rel="noopener">J Am Acad Child Adolesc Psychiatry, 2020</a> · Storch E.A. et al., <a href="https://doi.org/10.1016/j.brat.2023.104451" target="_blank" rel="noopener">Behaviour Research and Therapy, 2024</a> · Lebowitz E.R. et al., <em>Family accommodation in pediatric anxiety disorders</em>, <a href="https://doi.org/10.1002/da.21998" target="_blank" rel="noopener">Depression and Anxiety, 2013</a> · Omer H., Lebowitz E.R., <em>Nonviolent Resistance: Helping Caregivers Reduce Problematic Behaviors in Children and Adolescents</em>, <a href="https://doi.org/10.1111/jmft.12168" target="_blank" rel="noopener">J Marital Fam Ther, 2016</a> · Schorr-Sapir I. et al., <a href="https://doi.org/10.1007/s00787-021-01723-8" target="_blank" rel="noopener">Eur Child Adolesc Psychiatry, 2022</a> · Fongaro E. et al., <a href="https://doi.org/10.3389/fpsyt.2023.1124028" target="_blank" rel="noopener">Frontiers in Psychiatry, 2023</a>.</p>
+    </details>
+  </div>
+</section>
+
+<section id="primo-passo">
+  <div class="container">
+    <h2>Il primo passo, come va davvero</h2>
+    <ol class="passi">
+      <li><strong>Mi scrivi due righe</strong> dal modulo in fondo. Non serve il suo nome.</li>
+      <li><strong>Ti rispondo io, entro 24 ore lavorative</strong> (se scrivi il venerdì sera, entro lunedì sera), con due orari.</li>
+      <li><strong>Una chiamata di conoscenza di 30-40 minuti</strong>, in video o solo voce, da solo o con l'altro genitore, anche da due case.</li>
+      <li><strong>Che cosa succede.</strong> Ci conosciamo, ti ascolto e ti faccio domande, anche alcune che faccio a tutti sulla sicurezza (se ha parlato di farsi del male, se in casa ci sono state mani alzate). Alla fine ti dico se il percorso è adatto o che cosa viene prima, e se serve ti do un'indicazione per la sicurezza. Non è una seduta e non è ancora il percorso.</li>
+      <li><strong>Che cosa non sei obbligato a dire.</strong> Il suo nome non te lo chiedo, e a una domanda puoi non rispondere.</li>
+      <li><strong>Poi decidi con calma</strong> se cominciare.</li>
+    </ol>
+    <div class="cta-ripeti">
+      <a href="#contatto" class="btn btn-primary">Scrivimi due righe</a>
+      <p>Puoi anche solo leggere e decidere più avanti.</p>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="come-lavoriamo">
+  <div class="container">
+    <h2>Come lavoriamo, incontro per incontro</h2>
+    <h3>Prima: un incontro di valutazione</h3>
+    <p>75 minuti in video. Prima ciascuno di voi compila un questionario, la fotografia di partenza, e firma il consenso (solo chi partecipa). Nell'incontro si guarda prima la sicurezza, poi le situazioni concrete. Entro cinque giorni ricevete una <strong>mappa del percorso</strong> di due pagine, vostra anche se non proseguite.</p>
+    <h3>Poi: dieci incontri</h3>
+    <p>{{ site.durata_seduta }}, una volta alla settimana, online.</p>
+    <ul class="elenco">
+      <li><strong>Le prime due settimane</strong> non si cambia niente in casa: si osserva.</li>
+      <li><strong>Al terzo</strong> si sceglie il primo bersaglio, un vostro comportamento e mai il suo, si scrive il piano e si scelgono due persone di fiducia.</li>
+      <li><strong>Prima di cambiare, glielo dite</strong>, in due tempi preparati insieme. Il primo cambiamento parte di solito dopo circa un mese.</li>
+      <li><strong>Nelle tre settimane dopo</strong> puoi scrivermi una domanda breve: rispondo entro 24 ore lavorative.</li>
+      <li><strong>Al quinto</strong> una fotografia di come tiene il piano, non un verdetto; <strong>dal sesto</strong> si allarga il cerchio.</li>
+      <li><strong>Al decimo</strong> si ripete il questionario e si decide su che cosa è cambiato in voi: chiudere, al massimo due incontri in più, o che cosa viene dopo. Poi un richiamo a due mesi.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="costi">
+  <div class="container">
+    <h2>Quanto costa</h2>
+    <table class="costi">
+      <tr><th scope="row">Chiamata di conoscenza, 30-40 minuti</th><td>nessun costo</td></tr>
+      <tr><th scope="row">Incontro di valutazione, 75 minuti, con la mappa scritta</th><td>€{{ site.prezzo_valutazione }}</td></tr>
+      <tr><th scope="row">Ciascun incontro del percorso, {{ site.durata_seduta }}</th><td>€{{ site.prezzo_seduta }}</td></tr>
+    </table>
+    <p>{{ site.nota_costi }} Il percorso completo, con la valutazione, i dieci incontri e il richiamo a due mesi, costa in tutto <strong>intorno a 1.600 euro</strong>, contributo previdenziale e bollo compresi.</p>
+    <p><strong>Si paga incontro per incontro</strong>, nessun pacchetto in blocco: ci si ferma quando si vuole. Si disdice senza costi fino a 24 ore prima; dopo, l'incontro si paga.</p>
+  </div>
+</section>
+
+<section class="panel" id="riservatezza">
+  <div class="container">
+    <h2>Chi vede che cosa</h2>
+    <ul class="check">
+      <li><strong>Il modulo</strong> arriva solo a me, a {{ site.email }}, e la risposta te la scrivo io da lì. Scrivermi non ti iscrive a niente.</li>
+      <li><strong>Puoi non fare il suo nome</strong>, né nel messaggio né nella chiamata.</li>
+      <li><strong>Nessuno lo sa da me</strong>, né la scuola né i parenti: scrivo a qualcuno solo se me lo chiedi tu.</li>
+      <li><strong>Niente strumenti di analisi.</strong>{% if site.ads_tag_id and site.ads_tag_id != "" %} L'unico cookie conta gli annunci, e parte solo se gli dici sì.{% endif %} Le domande sulle cose fatte per amore restano nel tuo browser. Il resto è nell'<a href="{{ '/privacy/' | relative_url }}">informativa</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="dirlo">
+  <div class="container">
+    <h2>Dirlo a tuo figlio, senza segreti</h2>
+    <p>Non serve il suo permesso, ma niente si fa alle sue spalle. Se vuoi dirgli già adesso che chiedi aiuto, ecco una frase da fare tua:</p>
+    <p class="frase">«Ho cominciato a parlare con una persona, per me. Non per decidere di te alle tue spalle, e tu non devi venire. Voglio capire come starti vicino senza pesarti di più. Se un giorno vorrai sapere di che cosa parliamo, te lo racconto.»</p>
+    <p>Se non te la senti ancora, va bene. I cambiamenti in casa, invece, si preparano negli incontri e glieli dite sempre prima.</p>
+    <div class="box" id="padri">
+      <p><strong>Se sei il padre.</strong> Non serve aver già capito che cosa ha tuo figlio: il lavoro è pratico, un comportamento alla volta, scritto. Puoi venire con l'altro genitore o da solo, anche da un'altra casa. Vale per tutti e due: si può cominciare anche da soli.</p>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="aspettare">
+  <div class="container">
+    <h2>E se aspetto?</h2>
+    <p>È una scelta legittima, a volte quella giusta. Alcune difficoltà si attenuano da sole, altre no, e da fuori è difficile distinguerle. Di solito non cambiano da sole le abitudini che la casa ha preso intorno alla difficoltà, perché nel breve aiutano. Se aspetti, puoi farlo con <a href="{{ '/genitori/guida/' | relative_url }}">la guida</a> in mano.</p>
+  </div>
+</section>
+
+<section id="non-adatto">
+  <div class="container">
+    <h2>Quando non è la strada, o non ancora</h2>
     <ul class="check cross">
-      <li><strong>Se ha parlato di farsi del male, o lo ha fatto.</strong> Non si tocca niente in casa prima di aver messo in sicurezza quel punto. Nella chiamata lo guardiamo per primo, e vi dico quali passi vengono prima di tutto il resto.</li>
-      <li><strong>Se il ritiro ha il colore della tristezza più che della paura</strong>: non è l'ansia che lo tiene in camera, è che niente gli interessa più. Ridurre l'accomodamento a un ragazzo così lo isola invece di aiutarlo, e il lavoro cambia forma.</li>
-      <li><strong>Se sospettate un uso di sostanze</strong> o un cambiamento brusco che non vi spiegate: anche qui, prima si capisce, poi si decide.</li>
-      <li><strong>Se ha compiuto 18 anni.</strong> Scrivetemi comunque: dai 18 anni il figlio è un adulto e il lavoro con i genitori prende un'altra geometria, che vi spiego a voce.</li>
+      <li><strong>Ha parlato di farsi del male, o lo ha fatto:</strong> prima si mette in sicurezza quel punto, e nella chiamata lo guardiamo per primo.</li>
+      <li><strong>Più tristezza che paura</strong>, niente gli interessa più: prima una valutazione del suo umore, dal medico o dal pediatra.</li>
+      <li><strong>Alcol, sostanze, un cambiamento brusco</strong> che non ti spieghi, o un calo di peso: prima il medico.</li>
+      <li><strong>Un adulto di casa alza le mani:</strong> la strada è quella della protezione.</li>
+      <li><strong>Una diagnosi o una relazione</strong> per la scuola o un tribunale: qui non si fanno, perché io non lo vedo.</li>
+      <li><strong>Ha compiuto 18 anni:</strong> scrivimi comunque, il lavoro prende un'altra forma.</li>
     </ul>
-    <p class="quiet" style="margin-top:1.4rem">In tutti questi casi la chiamata di 15 minuti serve esattamente a questo: capire se questo è il percorso giusto adesso, oppure cosa viene prima.</p>
-  </div>
-</section>
-
-<section class="panel">
-  <div class="container">
-    <h2>Come funziona il percorso</h2>
-    <p>I numeri stanno scritti in chiaro, perché chi ha già provato tutto non ha bisogno di essere convinto: ha bisogno di sapere in cosa entra.</p>
-
-    <div class="step">
-      <div class="step-n">1</div>
-      <div>
-        <h3>Chiamata conoscitiva</h3>
-        <p class="step-price">15 minuti, videochiamata, non si paga</p>
-        <p>Serve a me per capire da dove partite, e a voi per capire se sono la persona giusta. Non contiene interventi e non impegna a niente. Se c'è qualcosa che viene prima, ve lo dico lì.</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-n">2</div>
-      <div>
-        <h3>Incontro di valutazione</h3>
-        <p class="step-price">€{{ site.prezzo_valutazione }}, una volta sola: un questionario a casa, 75 minuti in videochiamata, mappa scritta inclusa</p>
-        <p>Prima di vederci compilate un breve questionario che misura quanto la vita di casa si è riorganizzata intorno a vostro figlio: è la fotografia di partenza, e la ripeteremo a metà e alla fine. Poi un incontro di 75 minuti con entrambi, sulle situazioni concrete, su cosa avete già provato e su come reagisce lui. Ne esce una <strong>mappa del percorso</strong> di due pagine: il primo bersaglio, il piano, le misure. Resta vostra anche se decidete di non proseguire.</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-n">3</div>
-      <div>
-        <h3>Percorso</h3>
-        <p class="step-price">€{{ site.prezzo_seduta }} a incontro, {{ site.durata_seduta }}, settimanale, con entrambi i genitori o con chi dei due partecipa</p>
-        <p>Dieci incontri online, un bersaglio alla volta e un compito a casa fra uno e l'altro. Al quinto e al decimo si guardano i numeri insieme, con lo stesso questionario dell'inizio, così il cambiamento si misura invece di raccontarlo, e si decide se chiudere, cambiare bersaglio o aggiungere al massimo due incontri. Poi un richiamo a due mesi, per vedere cosa ha tenuto.</p>
-      </div>
-    </div>
-
-    <div class="box">
-      <p><strong>{{ site.nota_costi }}</strong> Il totale tipico del percorso completo, con la valutazione, i dieci incontri e il richiamo a due mesi, è intorno a 1.600 euro, contributo previdenziale e bollo compresi.</p>
-      <p><strong>Si paga incontro per incontro.</strong> Nessun pacchetto da versare in blocco, ci si ferma quando si vuole, senza penali.</p>
-      <p><strong>Disdetta gratuita fino a 24 ore prima.</strong> Sotto le 24 ore l'incontro viene addebitato: quello spazio era riservato a voi e non si riempie in poco tempo.</p>
+    <div class="box box-urgenze">
+      <p><strong>Se c'è un pericolo adesso</strong>, chiama il 112 o vai al pronto soccorso. Se in casa c'è violenza, il 1522 risponde a ogni ora. Per tuo figlio, se vuole parlare con qualcuno da solo, il 19696 di Telefono Azzurro è la linea per bambini e ragazzi.</p>
     </div>
   </div>
 </section>
 
-<section>
+<section class="panel faq" id="domande">
   <div class="container">
-    <h2>«E lui lo deve sapere?»</h2>
-    <p>Sì, e non alle sue spalle. Il percorso non è un modo per decidere di lui senza di lui: i cambiamenti che farete in casa glieli comunicherete voi, con parole che prepariamo insieme, prima di farli. Il messaggio che riceve non è «ti stiamo curando», è «non ti lasciamo da solo con questa cosa, e cambiamo noi per primi». Alcuni ragazzi, nel tempo, chiedono da sé di entrare in un percorso loro. Non è lo scopo di questo lavoro: è uno degli esiti possibili, e quando arriva lo si accoglie.</p>
+    <h2>Alcune domande, con le risposte</h2>
+    <h3>«Ma il problema è lui, non noi.»</h3>
+    <p>Chi sta male è lui, e non ti chiedo di prenderti una colpa: la causa non siete voi, ma la leva è lì.</p>
+    <h3>«E se è solo una fase?»</h3>
+    <p>Può darsi. Se scuola, amici e sonno tengono, spesso è un ragazzo che cresce: te lo dico nella chiamata.</p>
+    <h3>«Serve il consenso dell'altro genitore?»</h3>
+    <p>No: ciascuno firma per sé, lo conferma il parere dell'Ordine degli Psicologi della Lombardia del 23 novembre 2026.</p>
+    <div class="cta-ripeti">
+      <a href="#contatto" class="btn btn-primary">Scrivimi due righe</a>
+    </div>
+  </div>
+</section>
 
-    <h2 style="margin-top:2.6rem">«Serve il consenso dell'altro genitore?»</h2>
-    <p>No. In questo percorso il paziente è chi partecipa agli incontri, e ciascuno firma per sé: tutti e due, oppure uno solo di voi. Lo conferma anche il parere che ho chiesto all'Ordine degli Psicologi della Lombardia, ricevuto il 23 novembre 2026, e il fatto che negli incontri si parli di vostro figlio non cambia nulla, perché il lavoro è su come rispondete voi e lui non viene visto. Quindi potete cominciare anche se l'altro genitore, per ora, non se la sente di esserci: i cambiamenti che riguardano vostro figlio glieli farete sapere voi, con un messaggio che prepariamo insieme, perché un piano funziona meglio quando nessuno in famiglia lo scopre per caso.</p>
-
-    <h2 style="margin-top:2.6rem">Quando sono la persona giusta, e quando no</h2>
-    <p>Lavoro da vent'anni come psicologo e psicoterapeuta con gli adulti, e i genitori sono adulti: il paziente qui siete voi, con il vostro disagio, la vostra stanchezza e la vostra competenza su vostro figlio, che nessuno conosce meglio di voi. Da anni insegno anche come docente di sostegno in una scuola superiore di Milano, quindi la scuola, i professori e le mattine difficili li conosco dall'interno, non per sentito dire.</p>
-    <p>Se cercate qualcuno che vi ascolti e basta, probabilmente non sono la persona giusta. Se cercate qualcuno che vi dica cosa sta succedendo, su cosa si interviene e in che ordine, e che misuri con voi se funziona, allora sì. Il lavoro parte da dati raccolti, procede per obiettivi e si verifica con gli stessi strumenti a metà e alla fine: è una struttura, non una conversazione a tema.</p>
-    <p>Ricevo solo online, su appuntamento, da tutta Italia. Per un lavoro con due genitori, spesso in orari diversi fra loro, è una comodità e non un ripiego.</p>
+<section id="chi-sono">
+  <div class="container">
+    <h2>Chi sono, in breve</h2>
+    <p>Sono {{ site.author }}, psicologo e psicoterapeuta, iscritto all'Albo degli Psicologi della Lombardia dal 2006 (<a href="{{ site.opl_url }}" target="_blank" rel="noopener">n. 16571</a>), con la specializzazione in psicoterapia a indirizzo Analisi Bioenergetica. Insegno anche come docente di sostegno. Ricevo solo online, da tutta Italia.</p>
   </div>
 </section>
 
 <section class="panel" id="contatto">
   <div class="container">
     <h2>Scrivimi</h2>
-    <p>Bastano due righe: quanti anni ha, cosa succede in casa, cosa avete già provato. Potete non fare il suo nome. Vi rispondo personalmente entro 24 ore lavorative, con due possibilità di orario per la chiamata di 15 minuti.</p>
-    {% include contact-form.html source="Percorsi - Genitori" chips="Ha l'ansia e non vuole parlarne con nessuno|In casa si va avanti a scontri e porte chiuse|Ha già rifiutato uno psicologo|Siamo separati e non siamo d'accordo su cosa fare" %}
-    <p class="quiet" style="text-align:center; margin-top:1.4rem">Se preferite un messaggio, <a href="https://wa.me/{{ site.whatsapp_number }}?text=Buongiorno%2C%20sono%20un%20genitore%20e%20vorrei%20capire%20come%20funziona%20il%20percorso." target="_blank" rel="noopener">potete scrivermi su WhatsApp</a>.</p>
+    <p><strong>Anche due righe bastano</strong>, per esempio: «Ha 14 anni, da settembre non va più a scuola e di psicologi non vuole sentir parlare.» Puoi non fare il suo nome. Se sei il padre, scrivimi pure tu.</p>
+    {% include contact-form.html source="Percorsi - Genitori" chips="Ha già rifiutato uno psicologo|Non vuole più andare a scuola|In casa si va avanti a scontri e porte chiuse|Ha paura di molte cose e non vuole parlarne|Siamo separati e non siamo d'accordo su cosa fare" %}
+    <p class="quiet" style="text-align:center; margin-top:1.4rem">Se preferisci un messaggio, <a href="https://wa.me/{{ site.whatsapp_number }}?text=Buongiorno%2C%20sono%20un%20genitore%20e%20vorrei%20capire%20come%20funziona%20il%20percorso." target="_blank" rel="noopener">puoi scrivermi su WhatsApp</a>.</p>
   </div>
 </section>

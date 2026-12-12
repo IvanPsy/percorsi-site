@@ -14,12 +14,12 @@ description: "Come tratto i dati di chi visita percorsi.ivanferrero.it o mi scri
 <section class="legal">
   <div class="container">
     <h1>Privacy e trattamento dei dati</h1>
-    <p class="updated">Informativa per il sito percorsi.ivanferrero.it, ai sensi degli artt. 13 e 14 del Regolamento UE 2016/679 (GDPR) · Ultimo aggiornamento: 12 ottobre 2026</p>
+    <p class="updated">Informativa per il sito percorsi.ivanferrero.it, ai sensi degli artt. 13 e 14 del Regolamento UE 2016/679 (GDPR) · Ultimo aggiornamento: 12 dicembre 2026</p>
 
     <p class="lead">Chi arriva qui lo fa quasi sempre per qualcuno a cui tiene e per una situazione che non ha ancora raccontato a molti. Questa pagina dice, in modo verificabile, che cosa succede ai tuoi dati se mi scrivi. È corta perché il sito raccoglie poco.</p>
 
     <h2>1. Chi tratta i tuoi dati</h2>
-    <p><strong>{{ site.author }}</strong>, {{ site.credentials }}, {{ site.albo }}, P.IVA {{ site.piva }}. Sono io il Titolare del trattamento e non c'è nessun altro dietro: nessuna agenzia, nessun collaboratore con accesso ai messaggi. Per qualsiasi cosa riguardi i tuoi dati scrivi a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    <p><strong>{{ site.author }}</strong>, {{ site.credentials }}, {{ site.albo }}, P.IVA {{ site.piva }}, domicilio professionale in {{ site.domicilio }}. Sono io il Titolare del trattamento e non c'è nessun altro dietro: nessuna agenzia, nessun collaboratore con accesso ai messaggi. Per qualsiasi cosa riguardi i tuoi dati scrivi a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
 
     <h2>2. A cosa si applica</h2>
     <p>A questo sito, <code>percorsi.ivanferrero.it</code>, e al suo modulo di contatto. Il sito principale <a href="{{ site.hub_url }}">ivanferrero.it</a> e il sito <a href="{{ site.equilibrio_url }}">Equilibrio</a> hanno ciascuno la propria informativa.</p>
@@ -32,13 +32,14 @@ description: "Come tratto i dati di chi visita percorsi.ivanferrero.it o mi scri
     <p>Niente che dipenda da me. Il sito è ospitato su GitHub Pages, che registra i normali dati tecnici di ogni richiesta web (indirizzo IP, pagina richiesta, orario, tipo di browser) per far funzionare il servizio. <strong>Il sito non usa cookie</strong>, non carica caratteri o script da altri fornitori, non ha strumenti di analisi né pixel pubblicitari. Per questo non c'è un banner: non c'è niente a cui consentire.</p>
 {% endif %}
 
-    <h3>3.2 Se mi scrivi dal modulo</h3>
-    <p>Raccolgo il tuo <strong>indirizzo email</strong>, il <strong>messaggio</strong> che scrivi e la <strong>pagina da cui scrivi</strong>, indirizzo completo compreso (mi serve per capire cosa stavi leggendo e se sei arrivato da una delle mie schede o da un annuncio, non per profilarti). Il modulo consegna questi dati a uno script che gira dentro il mio account Google e che me li inoltra per email. I pulsanti facoltativi sopra il messaggio non inviano nulla per conto loro: scrivono una riga di testo dentro il messaggio, che resta tuo e che puoi cancellare prima di inviare.</p>
-    <p>Quello che scrivi riguarda spesso la salute di una persona a cui tieni, a volte un minore. Non ti chiedo il suo nome, e puoi non farlo: per capire se posso aiutarti bastano l'età e due righe su cosa succede. Se preferisci non far passare niente da un modulo online, puoi dirmi tutto a voce nella chiamata conoscitiva.</p>
+    <h3 id="modulo">3.2 Se mi scrivi dal modulo</h3>
+    <p>Raccolgo il tuo <strong>indirizzo email</strong>, il <strong>messaggio</strong> che scrivi (con il nome e la risposta a «che cosa vorresti fosse diverso», se li scrivi: sono campi facoltativi, e il browser li unisce al messaggio prima di inviarlo) e la <strong>pagina da cui scrivi</strong>, indirizzo completo compreso (mi serve per capire cosa stavi leggendo e se sei arrivato da una delle mie schede o da un annuncio, non per profilarti). Il modulo consegna questi dati a uno script che gira dentro il mio account Google e che me li inoltra per email. I pulsanti facoltativi sopra il messaggio non inviano nulla per conto loro: scrivono una riga di testo dentro il messaggio, che resta tuo e che puoi cancellare prima di inviare.</p>
+    <p>Quello che scrivi riguarda spesso la salute di una persona a cui tieni, a volte un minore. Non ti chiedo il suo nome, e puoi non farlo: per capire se posso aiutarti bastano l'età e due righe su cosa succede. Se preferisci non far passare niente da un modulo online, puoi dirmi tutto a voce nella chiamata di conoscenza.</p>
     <p>Se la consegna non riesce, il sito te lo dice invece di far finta di niente, e ti propone di mandarmi lo stesso testo dalla tua email o su WhatsApp. In quel caso non passa da Google: arriva dove decidi tu.</p>
 
     <h3>3.3 Se mi scrivi su WhatsApp</h3>
     <p>Vedo il tuo numero e quello che scrivi, come in qualsiasi conversazione WhatsApp. La conversazione passa dai server di Meta, con le loro regole: se questo ti pesa, usa il modulo o l'email.</p>
+
 {% if ads_on %}
 
     <h3 id="annunci">3.4 Se arrivi da un annuncio: lo strumento di misura</h3>
@@ -51,9 +52,15 @@ description: "Come tratto i dati di chi visita percorsi.ivanferrero.it o mi scri
     </ul>
 {% endif %}
 
+    <h3 id="questionario">3.5 Se rispondi alle domande sulle cose fatte per amore</h3>
+    <p>Le domande della pagina <a href="{{ '/genitori/per-amore/' | relative_url }}">/genitori/per-amore/</a> e la lettura che ne esce si calcolano tutte nel tuo browser: le risposte <strong>non vengono inviate a nessuno</strong>, né a me né ad altri, e il sito non le conserva. Chiusa la pagina, non restano da nessuna parte.{% if ads_on %} Se hai detto sì al cookie degli annunci, vale quanto scritto al punto 3.4, che riguarda la visita e non le risposte.{% endif %}</p>
+
+    <h3 id="guida">3.6 Se leggi o scarichi la guida</h3>
+    <p>La guida si legge nella pagina <a href="{{ '/genitori/guida/' | relative_url }}">/genitori/guida/</a> e si scarica in PDF <strong>senza lasciare nessun dato</strong>: niente email, niente registrazione, nessuna lista.</p>
+
     <h2>4. Su quale base giuridica</h2>
     <ul>
-      <li><strong>Misure precontrattuali</strong> (art. 6.1.b) per rispondere alla tua richiesta e fissare la chiamata conoscitiva.</li>
+      <li><strong>Misure precontrattuali</strong> (art. 6.1.b) per rispondere alla tua richiesta e fissare la chiamata di conoscenza.</li>
       <li><strong>Consenso esplicito</strong> (art. 9.2.a) per quanto, nel messaggio, riguarda la salute tua o di un familiare: me lo dai scrivendolo e premendo invio, e puoi scrivere meno di quanto il modulo permette.</li>
 {% if ads_on %}      <li><strong>Consenso</strong> (art. 6.1.a e art. 122 del Codice privacy) per il cookie e la misura degli annunci, dato dal banner e revocabile in ogni momento.</li>
 {% endif %}      <li><strong>Obbligo di legge</strong> (art. 6.1.c) per la fatturazione, se un percorso comincia.</li>
