@@ -6,12 +6,16 @@
   source="Percorsi - Genitori" e solo se il visitatore ha detto sì al banner
   (window.percConv la scarta altrimenti). Nessun dato del modulo va a Google.
   Parametro "da" (P06, decisione del 9/10): il rimando dalle schede porta
-  ?da=scheda-<slug>; il campo nascosto lo legge e lo invia come "da". Lo script
+  ?da=scheda-<slug>, le porte del questionario e della guida ?da=per-amore e
+  ?da=guida (12/12/2026); il campo nascosto lo legge e lo invia come "da". Lo script
   condiviso con Equilibrio oggi lo ignora (non va modificato), ma il valore
   arriva comunque nella riga «Pagina:» dell'avviso, che è l'indirizzo completo.
   Regola ereditata e non negoziabile: il successo si dichiara SOLO dopo che il
   server ha risposto {"ok":true}. Se la consegna fallisce, la pagina lo dice e
   offre email e WhatsApp con il testo già pronto.
+  12/12/2026 (I6): nome facoltativo e campo «diverso» composti nel messaggio
+  lato browser (cformComponi), errore accanto all'email, nota sotto il bottone
+  leggibile con il link all'informativa, messaggio dopo l'invio riscritto.
   Parametri: source (nome della pagina, obbligatorio), chips (lista di righe
   separate da "|" che diventano pulsanti facoltativi: ogni pulsante PREPONE la sua
   riga nel messaggio, che resta dell'utente e si può cancellare).
@@ -20,11 +24,16 @@
 {% if include.chips %}{% assign chips = include.chips | split: "|" %}{% endif %}
 
 <div class="cform" id="cformBlock">
-  <p class="cform-privacy"><span class="cform-badge">Arriva a me</span> La mail arriva direttamente a <strong>{{ site.email }}</strong>. Nessun centralino, nessuna segreteria, nessuna newsletter.</p>
-  <form id="cform" onsubmit="return cformSubmit(event)">
+  <p class="cform-privacy"><span class="cform-badge">Arriva a me</span> Il messaggio arriva direttamente a <strong>{{ site.email }}</strong>. Nessun centralino, nessuna segreteria. Scrivermi non ti iscrive a niente.</p>
+  <form id="cform" onsubmit="return cformSubmit(event)" novalidate>
+    <div class="cform-field">
+      <label for="cfNome">Come ti chiamo? <span class="opt">(facoltativo, basta il nome)</span></label>
+      <input type="text" id="cfNome" name="nome" autocomplete="given-name" maxlength="60">
+    </div>
     <div class="cform-field">
       <label for="cfEmail">La tua email <span class="req">*</span></label>
-      <input type="email" id="cfEmail" name="email" placeholder="L'indirizzo dove posso risponderti" required autocomplete="email">
+      <input type="email" id="cfEmail" name="email" placeholder="Dove posso risponderti" required autocomplete="email" aria-describedby="cfError">
+      <p class="cform-error" id="cfError" role="alert" hidden>Manca l'indirizzo, o c'è un errore di battitura: mi serve per risponderti.</p>
     </div>
 {% if chips %}
     <div class="cform-chips" id="cfChips">
@@ -34,28 +43,33 @@
         <button type="button" class="chip" aria-pressed="false" data-line="{{ c | strip }}">{{ c | strip }}</button>
 {% endfor %}
       </div>
-      <p class="cform-chips-note">Quello che scegli compare qui sotto, nel messaggio: puoi modificarlo o cancellarlo prima di inviare.</p>
+      <p class="cform-chips-note">Quello che scegli entra nel messaggio qui sotto, e puoi cambiarlo.</p>
     </div>
 {% endif %}
     <div class="cform-field">
-      <label for="cfMsg">Raccontami in due righe la situazione <span class="opt">(facoltativo)</span></label>
-      <textarea id="cfMsg" name="messaggio" rows="4" placeholder="Quanti anni ha, cosa succede in casa, cosa avete già provato. Puoi non fare nomi."></textarea>
+      <label for="cfMsg">Raccontami la situazione <span class="opt">(facoltativo)</span></label>
+      <textarea id="cfMsg" name="messaggio" rows="4" placeholder="Quanti anni ha, che cosa succede in casa, che cosa avete già provato. Anche due righe bastano."></textarea>
+    </div>
+    <div class="cform-field">
+      <label for="cfDiverso">Che cosa vorresti fosse diverso fra qualche mese? <span class="opt">(facoltativo)</span></label>
+      <textarea id="cfDiverso" name="diverso" rows="2" placeholder="Una frase, se ti va."></textarea>
     </div>
     <input type="hidden" id="cfSource" value="{{ form_source }}">
     <input type="hidden" id="cfDa" value="">
-    <p class="cform-error" id="cfError" hidden>Inserisci un indirizzo email valido.</p>
-    <button type="submit" class="btn btn-primary" id="cfBtn">Scrivimi, ti rispondo entro 24 ore</button>
-    <p class="cform-note">Solo email. Rispondo io, personalmente, con due possibilità di orario per una chiamata di 15 minuti.</p>
+    <button type="submit" class="btn btn-primary" id="cfBtn">Invia il messaggio</button>
+    <p class="cform-note"><strong>Che cosa succede adesso:</strong> ti rispondo io entro 24 ore lavorative, con due orari per una chiamata di conoscenza di 30-40 minuti. Inviando mi permetti di leggere quello che scrivi, anche se riguarda la salute, solo per risponderti (<a href="{{ '/privacy/' | relative_url }}#modulo">come tratto i dati</a>). Se c'è un pericolo adesso, non scrivere qui: chiama il 112.</p>
   </form>
 </div>
 
-<div class="cform-done" id="cformDone" hidden>
+<div class="cform-done" id="cformDone" hidden tabindex="-1">
   <p class="cform-done-icon" aria-hidden="true">✓</p>
   <h3>Messaggio ricevuto</h3>
-  <p>Ti rispondo personalmente entro 24 ore lavorative, con due possibilità di orario. Controlla anche la cartella spam.</p>
-</div>
+  <p>Ti rispondo io, entro 24 ore lavorative, con due possibilità di orario per la chiamata. Se fra due giorni lavorativi non trovi niente, guarda nella posta indesiderata, oppure scrivimi su <a href="https://wa.me/{{ site.whatsapp_number }}" target="_blank" rel="noopener">WhatsApp</a>: a volte una risposta si perde.</p>
+  <p>Se nel frattempo c'è un pericolo immediato, non aspettare la mia risposta: chiama il 112.</p>
+{% if form_source == "Percorsi - Genitori" %}  <p>Mentre aspetti, se ti va, c'è <a href="{{ '/genitori/guida/' | relative_url }}?da=dopo-modulo">una guida da leggere con calma</a>.</p>
+{% endif %}</div>
 
-<div class="cform-fallback" id="cformFallback" hidden>
+<div class="cform-fallback" id="cformFallback" hidden tabindex="-1">
   <h3>Il messaggio non è partito</h3>
   <p>È un problema mio, non tuo, e non voglio che vada perso. Il testo che hai scritto è già pronto qui sotto.</p>
   <a href="#" id="cfMailto" class="btn btn-primary">Mandalo dalla tua email →</a>
@@ -94,18 +108,38 @@
   });
 })();
 
+/* Il messaggio si compone qui, nel browser: lo script che riceve (condiviso con
+   Equilibrio) legge solo email, messaggio, source, pagina e da, e non cambia.
+   Nome e «diverso» entrano come righe del messaggio. Il testo dei pulsanti resta
+   intatto dentro il messaggio: lo script riconosce il candidato CCQ da
+   «rifiutato uno psicologo», quindi quel pulsante non si riscrive. */
+function cformComponi() {
+  function v(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  var nome = v('cfNome'), testo = v('cfMsg'), diverso = v('cfDiverso'), parti = [];
+  if (nome) parti.push('Nome: ' + nome);
+  if (testo) parti.push(testo);
+  if (diverso) parti.push('Che cosa vorrei fosse diverso fra qualche mese: ' + diverso);
+  return parti.join('\n\n');
+}
+
 function cformSubmit(e) {
   e.preventDefault();
-  var email = document.getElementById('cfEmail').value.trim();
-  var msg = document.getElementById('cfMsg').value.trim();
+  var emailEl = document.getElementById('cfEmail');
+  var email = emailEl.value.trim();
+  var msg = cformComponi();
   var source = document.getElementById('cfSource').value;
   var btn = document.getElementById('cfBtn');
   var err = document.getElementById('cfError');
-  if (!email || email.indexOf('@') === -1) { err.hidden = false; return false; }
-  err.hidden = true; btn.disabled = true; btn.textContent = 'Invio in corso…';
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    err.hidden = false; emailEl.setAttribute('aria-invalid', 'true'); emailEl.focus(); return false;
+  }
+  err.hidden = true; emailEl.removeAttribute('aria-invalid'); btn.disabled = true; btn.textContent = 'Invio in corso…';
 
   var ENDPOINT = '{{ site.contact_endpoint }}', chiuso = false;
-  function show(id) { ['cformBlock','cformDone','cformFallback'].forEach(function (x) { document.getElementById(x).hidden = (x !== id); }); }
+  function show(id) {
+    ['cformBlock','cformDone','cformFallback'].forEach(function (x) { document.getElementById(x).hidden = (x !== id); });
+    var el = document.getElementById(id); if (el && el.focus) el.focus();
+  }
   function consegnato() {
     show('cformDone');
     if (source === 'Percorsi - Genitori' && typeof window.percConv === 'function') window.percConv('modulo');
