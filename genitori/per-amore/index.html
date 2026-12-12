@@ -1,0 +1,133 @@
+---
+layout: default
+title: "Le cose che forse fate già per amore"
+seo_title: "Le cose che forse fate già per amore: domande per genitori"
+description: "Dieci domande per vedere dove la vita di casa si è riorganizzata intorno alla difficoltà di un figlio, con una lettura scritta alla fine. Tutto resta nel tuo browser: nessun dato inviato, nessuna email."
+# Questionario pubblico del percorso genitori (decisione di Ivan del 12/12/2026).
+# Testo da audit P15, 03 § 4.2, corretto secondo O1 di 09-avvocato-del-diavolo.md
+# e le decisioni del 12/12: la lettura descrive solo i gesti del genitore, mai il
+# figlio; nessuna rassicurazione; nessun punteggio né soglia che cambia la porta;
+# con una risposta di sicurezza o di umore «sì» o «non so» compare il riquadro di
+# sicurezza e la sola porta è scrivere (o i numeri d'urgenza). Nessuna richiesta di
+# rete, niente localStorage, niente cookie dal questionario: la logica è tutta
+# nello script qui sotto. Domande scritte da Ivan, nessuna scala ricopiata.
+voci:
+  - id: v1
+    d: "rispondi al posto suo: al telefono, con i parenti, con i professori, nei negozi?"
+  - id: v2
+    d: "rispondi più volte alla stessa domanda per tranquillizzarlo, anche se sai che fra poco te la rifarà?"
+  - id: v3
+    d: "resti con lui o lo accompagni dove alla sua età potrebbe andare da solo (a scuola, a dormire, fuori casa)?"
+  - id: v4
+    d: "lo tieni a casa da scuola, o lo giustifichi, quando non se la sente?"
+  - id: v5
+    d: "rinunciate a ospiti, uscite, viaggi o feste perché per lui sarebbe troppo?"
+  - id: v6
+    d: "gli porti da mangiare in camera, o adattate pasti e orari di casa ai suoi?"
+  - id: v7
+    d: "eviti certi argomenti (la scuola, gli amici, il futuro) perché lo agitano o lo fanno esplodere?"
+  - id: v8
+    d: "fai al posto suo cose che potrebbe fare lui: chiamate, commissioni, messaggi, iscrizioni?"
+  - id: v9
+    d: "dopo che ha alzato la voce, sbattuto le porte o minacciato, ritiri un no che avevi detto?"
+  - id: v10
+    d: "eviti di chiedergli alcune cose, perché il prezzo di chiederle è diventato troppo alto?"
+---
+
+<section class="hero">
+  <div class="container stretto">
+    <p class="eyebrow">Per genitori · {{ site.author }}, psicoterapeuta</p>
+    <h1>Le cose che forse fate già per amore</h1>
+    <p class="lead">Quando un figlio sta male, la casa si riorganizza intorno a lui un gesto alla volta, e quasi sempre per amore. Queste domande ti aiutano a vedere dove è successo, in pochi minuti, e alla fine ti scrivono una lettura di quello che hai indicato.</p>
+    <p class="hero-note">Non è un test validato e non è una diagnosi: le domande le ho scritte io, e la lettura descrive i gesti che indichi, non tuo figlio. Le risposte restano nel tuo browser: da questa pagina non parte nessun dato, nemmeno l'email, e quando la chiudi o la ricarichi sparisce tutto.</p>
+    <p class="nota-ragazzo"><strong>Se sei un ragazzo o una ragazza e sei finito qui:</strong> questa pagina è scritta per i genitori e parla di quello che fanno loro, non di te. Se c'è qualcosa che ti pesa e vuoi parlarne con qualcuno, Telefono Azzurro risponde anche a te, al 19696 o in chat, a ogni ora; e se sei in pericolo, chiama il 112.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container stretto">
+    <noscript>
+      <div class="avviso-nojs">
+        <p><strong>In questo browser JavaScript è spento.</strong> La lettura scritta alla fine la prepara un piccolo programma che gira solo nel tuo browser, e senza di lui non compare. Le domande puoi leggerle lo stesso, come un elenco, e rispondere fra te e te; poi, se vuoi, trovi le stesse cose spiegate per esteso nella <a href="/genitori/guida/">guida «Quando tuo figlio dice no all'aiuto»</a>, oppure puoi <a href="/genitori/?da=per-amore#contatto">scrivermi due righe</a>.</p>
+      </div>
+    </noscript>
+
+    <form id="qForm" class="q-form" novalidate aria-describedby="qIntro">
+      <h2 id="qIntro">Nelle ultime quattro settimane, quanto spesso…</h2>
+      {% for v in page.voci %}
+      <fieldset class="q" id="f-{{ v.id }}">
+        <legend>{{ forloop.index }}. …{{ v.d }}</legend>
+        <div class="q-scelte">
+          <label><input type="radio" name="{{ v.id }}" value="0"> mai</label>
+          <label><input type="radio" name="{{ v.id }}" value="1"> qualche volta</label>
+          <label><input type="radio" name="{{ v.id }}" value="2"> spesso</label>
+          <label><input type="radio" name="{{ v.id }}" value="3"> quasi ogni giorno</label>
+        </div>
+      </fieldset>
+      {% endfor %}
+
+      <h2>Due domande facoltative</h2>
+      <fieldset class="q" id="f-perche">
+        <legend>Quando fai queste cose, di solito è perché…</legend>
+        <div class="q-scelte">
+          <label><input type="radio" name="perche" value="A"> lo vedo in difficoltà e voglio risparmiargli di stare peggio</label>
+          <label><input type="radio" name="perche" value="B"> se non lo faccio si arrabbia, alza la voce o minaccia</label>
+          <label><input type="radio" name="perche" value="AB"> tutte e due, a seconda dei giorni</label>
+          <label><input type="radio" name="perche" value="NS"> non lo so</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" id="f-spazio">
+        <legend>Quanto spazio prendono queste cose nelle tue giornate e in quelle della famiglia?</legend>
+        <div class="q-scelte">
+          <label><input type="radio" name="spazio" value="poco"> poco</label>
+          <label><input type="radio" name="spazio" value="abbastanza"> abbastanza</label>
+          <label><input type="radio" name="spazio" value="molto"> molto</label>
+        </div>
+      </fieldset>
+
+      <h2>Quattro domande sulla sicurezza</h2>
+      <p class="quiet">Servono a non proporti una strada sbagliata per la vostra situazione. Anche queste risposte restano qui.</p>
+      <fieldset class="q" id="f-s1">
+        <legend>Nell'ultimo anno ha detto, anche una volta o scherzando, che vorrebbe farsi del male o non esserci più?</legend>
+        <div class="q-scelte">
+          <label><input type="radio" name="s1" value="no"> no</label>
+          <label><input type="radio" name="s1" value="si"> sì</label>
+          <label><input type="radio" name="s1" value="ns"> non so</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" id="f-s2">
+        <legend>Negli ultimi tre mesi, in casa, qualcuno è stato spinto o colpito, o ha avuto paura per la propria sicurezza?</legend>
+        <div class="q-scelte">
+          <label><input type="radio" name="s2" value="no"> no</label>
+          <label><input type="radio" name="s2" value="figlio"> sì, per un comportamento di mio figlio o mia figlia</label>
+          <label><input type="radio" name="s2" value="adulto"> sì, per un comportamento di un adulto</label>
+          <label><input type="radio" name="s2" value="nr"> preferisco non rispondere</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" id="f-s3">
+        <legend>Da almeno due settimane, le cose che prima gli piacevano non gli interessano quasi più?</legend>
+        <div class="q-scelte">
+          <label><input type="radio" name="s3" value="no"> no</label>
+          <label><input type="radio" name="s3" value="si"> sì</label>
+          <label><input type="radio" name="s3" value="ns"> non so</label>
+        </div>
+      </fieldset>
+      <fieldset class="q" id="f-s4">
+        <legend>Negli ultimi mesi ti è capitato di temere che usi alcol o sostanze?</legend>
+        <div class="q-scelte">
+          <label><input type="radio" name="s4" value="no"> no</label>
+          <label><input type="radio" name="s4" value="si"> sì</label>
+          <label><input type="radio" name="s4" value="ns"> non so</label>
+        </div>
+      </fieldset>
+
+      <p class="q-errore" id="qErr" role="alert" aria-live="assertive"></p>
+      <button type="submit" class="btn btn-primary q-invia" id="qInvia" hidden>Leggi che cosa hai indicato</button>
+      <p class="cform-note" id="qNota" hidden>Nessun dato lascia questa pagina.</p>
+    </form>
+
+    <div id="esito" class="esito" hidden tabindex="-1"></div>
+  </div>
+</section>
+
+<script src="{{ '/assets/js/per-amore.js' | relative_url }}" defer></script>
